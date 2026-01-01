@@ -1,0 +1,109 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #000;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* App container */
+.app-container {
+    background-color: #1e1e1e;
+    color: white;
+    width: 90%;
+    max-width: 500px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.6);
+}
+
+/* Title */
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Input area */
+.note-input {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Inputs */
+#noteTitle,
+#noteText {
+    background-color: #2a2a2a;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+#noteText {
+    min-height: 120px;
+    resize: none;
+}
+
+/* Add button */
+#addNoteButton {
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#addNoteButton:hover {
+    background-color: #43a047;
+}
+
+/* Notes list */
+.notes-list {
+    margin-top: 20px;
+}
+
+/* Note card */
+.note {
+    background-color: #2a2a2a;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.note h3 {
+    margin: 0 0 5px;
+}
+
+.note p {
+    margin: 0;
+    color: #ddd;
+}
+
+/* Delete button */
+.note button {
+    margin-top: 10px;
+    background-color: #e53935;
+    border: none;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.note button:hover {
+    background-color: #d32f2f;
+}
+
+/* Mobile friendly */
+@media (max-width: 480px) {
+    .app-container {
+        width: 95%;
+        padding: 15px;
+    }
+}
